@@ -1,0 +1,5 @@
+region,customer_id,total_sales,rank
+East,C001,12000,1
+East,C002,10000,2
+West,C003,15000,1
+West,C004,9000,2
